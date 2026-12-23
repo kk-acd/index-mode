@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "INDEX 规范模式",
+    "description": "新增一个按工作区 INDEX.md 归档保存的 Agent 模式。该模式的提示只保留精简规则，模型在保存前按需用 read 读取当前工作区的 INDEX.md（不再每个请求附带整份索引快照），按任务目录、README 与索引表的既有约定保存文件；任务用到的外部源文件要先复制进任务目录的 `源文件/`，README 只引用工作区内副本。一次 write/edit/apply_patch 之后若文件数、任务目录、README 或源文件副本与 INDEX.md 对不上，还会附上一条保存后自查提醒。"
+  }
+}
