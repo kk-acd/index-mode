@@ -1,0 +1,27 @@
+{
+  "name": "@local/dsh-index-mode",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "An INDEX.md-aware agent preset that saves workspace files by the workspace's own archive conventions, copies outside source files into the task folder, and reads INDEX.md on demand to keep prompt overhead small.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
