@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "INDEX conventions mode",
+    "description": "Adds an agent preset that saves workspace files by the workspace's own INDEX.md conventions. Sessions in this mode get a short rule section and read the current workspace INDEX.md on demand (no per-request index snapshot), copy outside source files into the task's 源文件/ folder, and receive a short post-write self-check reminder when a write leaves file counts, task folders, READMEs, or source copies out of sync."
+  }
+}
