@@ -22,7 +22,7 @@
 
 ## 安装与使用
 
-1. 把 `index-mode` 文件夹放在一个**不会被移动或删除**的本地位置（当前 profile 用 `link:` 指向 `C:\Users\lichengxun\Documents\deepseek-harness\default-workspace\index-mode`）；之后别挪这个目录。
+1. 把 `index-mode` 文件夹放在一个**不会被移动或删除**的本地位置；之后别挪这个目录。
 2. 打开 DSH：**设置 → 插件 → 添加插件 → 选择本地目录**，选中 `index-mode` 文件夹；或让 Agent 调用 `plugin_manager` 的 `install_bundle`，`target` 填该文件夹的绝对路径。
 3. 如果插件管理器要求，完全退出 DSH 再重新打开。
 4. 新建会话，在模式选择器里选「INDEX 规范模式」，然后正常提任务即可。
